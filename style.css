@@ -1,0 +1,70 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+html{scroll-behavior:smooth}
+body{background:#241009;color:#f5e8d8;overflow-x:hidden}
+a{color:#f5e8d8;text-decoration:none}
+button{cursor:pointer;transition:.3s;border:none}
+button:hover{transform:scale(1.05)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;position:fixed;top:0;left:0;width:100%;z-index:100;background:rgba(36,16,9,.92);backdrop-filter:blur(10px)}
+.logo{letter-spacing:4px;font-size:20px;font-weight:bold}
+.links a{margin:0 12px;font-size:12px;letter-spacing:1px}
+.links a:hover{color:#e8b48a}
+.nav-btn{background:#fff;color:#241009;padding:10px 18px;border-radius:25px;font-weight:bold;font-size:13px}
+.nav-btn:hover{background:#e8b48a}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px 30px;gap:8px}
+.top-text{letter-spacing:3px;font-size:11px;opacity:.7}
+.hero h1{font-size:clamp(48px,12vw,90px);line-height:1.05;font-weight:400}
+.hero h1 span{font-style:italic;color:#e8b48a}
+.sub{font-size:18px;font-style:italic;opacity:.9}
+.ice-box{width:min(420px,85vw);margin:5px 0;animation:float 3s ease-in-out infinite}
+.ice-box img{width:100%;height:auto;filter:drop-shadow(0 25px 25px rgba(0,0,0,.6))}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.hero-btn{background:#fff;color:#241009;padding:14px 28px;border-radius:30px;font-weight:bold}
+.hero-btn:hover{background:#e8b48a}
+.sec2{display:flex;align-items:center;gap:50px;padding:90px 6%;background:#f5e8d8;color:#241009}
+.sec2 .left,.sec2 .right{flex:1}
+.sec2 .left img{width:100%;height:550px;object-fit:cover;border-radius:20px}
+.sec2 h2{font-size:clamp(36px,5vw,58px);line-height:1.1}
+.sec2 p{margin:18px 0;line-height:26px;opacity:.8}
+.sec2 button{background:#241009;color:#fff;padding:13px 26px;border-radius:30px}
+.mini{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
+.mini div{background:#fff;padding:14px 18px;border-radius:14px;text-align:center}
+.sec3{display:flex;align-items:center;justify-content:center;padding:90px 5%;background:#241009;text-align:center}
+.brownie-wrap{max-width:750px;width:100%}
+.brownie-wrap h2{font-size:clamp(36px,6vw,60px)}
+.brownie{width:100%;height:420px;object-fit:cover;border-radius:20px;margin-top:25px}
+.white-btn{background:#fff;color:#241009;padding:14px 28px;border-radius:30px;font-weight:bold;margin-top:20px}
+.sec4{background:#f5e8d8;color:#241009;text-align:center;padding:90px 5%}
+.sec4 h2{font-size:clamp(32px,6vw,50px)}
+.cards{display:flex;gap:18px;justify-content:center;margin:40px 0;flex-wrap:wrap}
+.card{background:#fff;padding:14px;border-radius:18px;width:260px;text-align:left;transition:.3s;cursor:pointer}
+.card:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(0,0,0,.2)}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:12px}
+.card h3{margin:10px 0 4px}
+.card p{opacity:.7;font-size:14px}
+.card span{font-weight:bold}
+.card button{float:right;background:#241009;color:#fff;padding:7px 14px;border-radius:20px}
+.big-btn{background:#241009;color:#fff;padding:15px 35px;border-radius:30px;font-size:15px}
+.footer{margin-top:30px;opacity:.6}
+.popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:200;justify-content:center;align-items:center;padding:20px}
+.popup-box{background:#fff;color:#241009;padding:35px 25px;border-radius:20px;text-align:center;position:relative;width:min(340px,90vw)}
+.popup-box button{background:#241009;color:#fff;padding:12px 25px;border-radius:25px;margin-top:18px}
+.close{position:absolute;top:10px;right:15px;cursor:pointer}
+
+/* MOBILE - Yahi professional banata hai */
+@media(max-width:768px){
+  nav{padding:12px 16px}
+  .logo{font-size:16px;letter-spacing:2px}
+  .links a{margin:0 6px;font-size:10px}
+  .nav-btn{padding:8px 12px;font-size:11px}
+  .hero{padding-top:80px;gap:6px;min-height:100svh}
+  .ice-box{width:78vw}
+  .sec2{flex-direction:column;padding:60px 16px;gap:25px;text-align:center}
+  .sec2 .left img{height:320px}
+  .sec2 p{margin:15px auto}
+  .mini{justify-content:center}
+  .sec3{padding:60px 16px}
+  .brownie{height:280px}
+  .sec4{padding:60px 16px}
+  .cards{flex-direction:column;align-items:center}
+  .card{width:100%;max-width:340px}
+}

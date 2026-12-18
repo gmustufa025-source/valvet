@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELVETTE - A Little Indulgence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">VELVETTE</div>
+  <div class="links">
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#flavours">SHOP</a>
+  </div>
+  <button class="nav-btn" onclick="orderNow()">ORDER NOW</button>
+</nav>
+
+<section class="hero" id="home">
+  <p class="top-text">VELVETTE ICE CREAM • EST. 2026</p>
+  <h1>A LITTLE<br><span>INDULGENCE</span></h1>
+  <p class="sub">Chocolate, Reimagined.</p>
+  <div class="ice-box">
+    <img src="sundae.png" onerror="this.src='https://static.vecteezy.com/system/resources/previews/067/870/485/large_2x/decadent-chocolate-ice-cream-sundae-with-chocolate-shavings-in-a-glass-bowl-isolated-on-transparent-background-free-png.png'">
+  </div>
+  <button class="hero-btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">EXPLORE MENU ↓</button>
+</section>
+
+<section class="sec2" id="about">
+  <div class="left">
+    <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=800&q=80">
+  </div>
+  <div class="right">
+    <h2>CHOCOLATE,<br>REIMAGINED.</h2>
+    <p>Rich dark chocolate swirling around creamy vanilla. Pure happiness in every single bite.</p>
+    <button onclick="document.getElementById('flavours').scrollIntoView({behavior:'smooth'})">LEARN MORE →</button>
+    <div class="mini">
+      <div><b>100%</b><br>Natural</div>
+      <div><b>4.9 ★</b><br>Rating</div>
+      <div><b>50+</b><br>Flavours</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec3">
+  <div class="brownie-wrap">
+    <h2>THE SIGNATURE<br>CREATION</h2>
+    <p>Our famous brownie sundae.</p>
+    <img class="brownie" src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=900&q=80">
+    <br><br>
+    <button class="white-btn" onclick="orderNow()">TRY THIS NOW 🍫</button>
+  </div>
+</section>
+
+<section class="sec4" id="flavours">
+  <h2>OUR FLAVOURS</h2>
+  <p class="sec4-sub">Apna favourite pick karo 👇</p>
+  <div class="cards">
+    <div class="card" onclick="orderNow('Dark Chocolate')">
+      <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500&q=80">
+      <h3>Dark Chocolate</h3><p>Rich & Creamy</p><span>Rs. 850</span><button>ADD +</button>
+    </div>
+    <div class="card" onclick="orderNow('Vanilla Bean')">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=80">
+      <h3>Vanilla Bean</h3><p>Classic Love</p><span>Rs. 750</span><button>ADD +</button>
+    </div>
+    <div class="card" onclick="orderNow('Strawberry')">
+      <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=500&q=80">
+      <h3>Strawberry</h3><p>Fresh & Sweet</p><span>Rs. 800</span><button>ADD +</button>
+    </div>
+  </div>
+  <button class="big-btn" onclick="orderNow()">ORDER NOW →</button>
+  <p class="footer">Made with ❤️ by VELVETTE • Karachi</p>
+</section>
+
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <span class="close" onclick="closePopup()">✕</span>
+    <h2>🎉 Order Placed!</h2>
+    <p id="popup-text">Your order is on the way!</p>
+    <button onclick="closePopup()">OK, YUMMY!</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
